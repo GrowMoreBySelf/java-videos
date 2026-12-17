@@ -18,3 +18,5 @@ Videos for the video-app's Java & Spring Boot course, one folder per level. The 
 | java-level-11 | Level 11 · Testing |
 
 `java-012-2.mp4` is lesson 12, part 2. The lesson titles and lengths are in the video-app's `assets/courses/courses.json`.
+
+`java-012-practice.zip` holds lesson 12's README, code, exercises and solutions. Learners download it in the app to run on a laptop.
